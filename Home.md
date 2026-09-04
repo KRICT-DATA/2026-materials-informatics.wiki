@@ -10,7 +10,7 @@
 - [ ] 기말고사 프로젝트 예시
 
 ### `1주차` **과목 소개 및 소재정보학 개론** 
-- [2025.09.03 이예리](https://gitlab.chemdx.org/education/2026-materials-informatics/-/tree/master/week_01)
+- [2025.09.03 이예리](https://github.com/KRICT-DATA/2026-materials-informatics/tree/main/week_01)
 - 표준연 301동 지하1층 회의실 1
 
 ### `2주차` **기계학습 기초 1**
