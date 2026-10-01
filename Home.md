@@ -26,15 +26,15 @@
 - 화학연 디딤돌플라자 소회의실(309호-12석)
 
 ### `5주차` **소재 탐색 사례 소개 및 실습**
-- [2025.10.01 이예리]()
+- [2025.10.01 이예리](https://github.com/KRICT-DATA/2026-materials-informatics/tree/main/week_05)
 - 화학연 디딤돌플라자 소회의실(304호-12석)
 
 ### `6주차` **딥러닝 기초, 그래프 표현**
-- [2025.10.08 이예리]()
+- [2025.10.08 이예리](https://github.com/KRICT-DATA/2026-materials-informatics/tree/main/week_06)
 - 화학연 디딤돌플라자 소회의실(304호-12석)
 
 ### `7주차` **소형 AI 에어진트 구축 실습을 통한 SISSO 기법 활용한 소재 물성 예측** 
-- [2025.10.15 유수현]()
+- [2025.10.15 유수현](https://github.com/KRICT-DATA/2026-materials-informatics/tree/main/week_07)
 - 화학연 디딤돌플라자 소회의실(304호-12석)
 
 ### `8주차` **중간고사**
