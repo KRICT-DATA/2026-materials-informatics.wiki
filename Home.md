@@ -42,19 +42,19 @@
 - 화학연 디딤돌플라자 소회의실(304호-12석)
 
 ### `9주차` **LLM 기반 소재 데이터 수집** 
-- [2026.10.29 우준희]()
+- [2026.10.29 우준희](https://github.com/KRICT-DATA/2026-materials-informatics/tree/main/week_09)
 - 화학연 디딤돌플라자 소회의실(304호-12석)
 
 ### `10주차` **소재 탐색에서의 베이지안 최적화의 활용** 
-- [2026.11.05 안광노]()
+- [2026.11.05 안광노](https://github.com/KRICT-DATA/2026-materials-informatics/tree/main/week_10)
 - 화학연 디딤돌플라자 소회의실(304호-12석)
 
 ### `11주차` **소재 탐색을 위한 실험 자동화 인터페이싱 기초** 
-- [2026.11.12 안광노]()
+- [2026.11.12 안광노](https://github.com/KRICT-DATA/2026-materials-informatics/tree/main/week_11)
 - 화학연 디딤돌플라자 소회의실(304호-12석)
 
 ### `12주차` **실험 공정 설계를 위한 언어모델 및 RAG의 활용**
-- [2026.11.19 안광노]()
+- [2026.11.19 안광노](https://github.com/KRICT-DATA/2026-materials-informatics/tree/main/week_12)
 - 화학연 디딤돌플라자 소회의실(304호-12석)
 
 **숙제** (11/19일까지 제출) 기말 프로젝트 주제 및 연구 진행 계획서 작성하여 이예리 박사(yealee@krict.re.kr)에게 제출 (양식 없음, 1페이지 내외)
@@ -62,15 +62,15 @@
 
 
 ### `13주차` **온톨로지 기반의 소재 데이터베이스 구축 기초** 
-- [2026.11.26 유수현]()
+- [2026.11.26 유수현](https://github.com/KRICT-DATA/2026-materials-informatics/tree/main/week_13)
 - 화학연 디딤돌플라자 소회의실(304호-12석)
 
 ### `14주차` **AI, 로봇을 활용한 자율 실험 기반의 신소재 탐색 연구** 
-- [2026.12.03 우준희]()
+- [2026.12.03 우준희](https://github.com/KRICT-DATA/2026-materials-informatics/tree/main/week_14)
 - 화학연 디딤돌플라자 소회의실(304호-12석)
 
 ### `15주차` **자율화 실험실용 온톨로지 기반의 플랫폼 구축 및 활용** 
-- [2026.12.10 유수현]()
+- [2026.12.10 유수현](https://github.com/KRICT-DATA/2026-materials-informatics/tree/main/week_15)
 - 화학연 디딤돌플라자 소회의실(304호-12석)
 
 ### `16주차` **기말 프로젝트 발표** (10분 내외 발표) 
